@@ -16,24 +16,43 @@ HF Spaces runs Gradio apps natively, is free, and gives a public URL a recruiter
 2. **Add your HF token as a repo secret** *(optional — only needed if model is gated)*
    - Space Settings → Repository secrets → `HF_TOKEN`
 
-3. **Push the code**
+3. **Swap in the Space card README** (HF Spaces requires YAML frontmatter in `README.md` at repo root; our project README doesn't have it)
    ```bash
-   # Add HF Spaces as a remote
+   # On a dedicated deploy branch so your main branch keeps the project README
+   git checkout -b hf-space
+   mv README.md README_PROJECT.md
+   mv README_HF.md README.md
+   git add -A
+   git commit -m "chore: swap README for HF Space card"
+   ```
+
+4. **Push the code**
+   ```bash
+   # Add HF Spaces as a remote (use a token with write access as the password, or
+   # configure a credential helper — HF will prompt for username/token on push)
    git remote add space https://huggingface.co/spaces/<YOUR_HF_USERNAME>/resume-fit-checker
 
-   # Push
-   git push space main
+   # Push the deploy branch to the Space's main branch
+   git push --force space hf-space:main
    ```
-   HF Spaces detects the Dockerfile and builds automatically. Build takes ~5–10 minutes (pip install + model download).
+   HF Spaces detects the Dockerfile and builds automatically. Build takes ~10–15 minutes
+   (CPU torch install + model pre-bake in the image).
 
-4. **Verify**
+   You can watch build logs at:
+   `https://huggingface.co/spaces/<YOUR_HF_USERNAME>/resume-fit-checker/logs/build`
+
+5. **Verify**
    ```bash
    curl https://<YOUR_HF_USERNAME>-resume-fit-checker.hf.space/health
    # Expected: {"status":"ok"}
+
+   curl https://<YOUR_HF_USERNAME>-resume-fit-checker.hf.space/version
+   # Expected: {"model":"all-MiniLM-L6-v2","git_sha":"<short sha>"}
    ```
 
-5. **Open the UI**
+6. **Open the UI**
    - https://huggingface.co/spaces/<YOUR_HF_USERNAME>/resume-fit-checker
+   - Direct app URL: https://<YOUR_HF_USERNAME>-resume-fit-checker.hf.space/ui
 
 ### Notes
 - Spaces sleep after ~30 min idle. Cold start takes ~30s (model already in image).
