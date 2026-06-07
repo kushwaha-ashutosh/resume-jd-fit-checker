@@ -13,7 +13,7 @@ COPY requirements.txt .
 # Install CPU-only torch first (avoids pulling the full CUDA wheel)
 RUN pip install --no-cache-dir --upgrade pip \
  && pip install --no-cache-dir \
-      torch==2.5.1+cpu \
+      torch==2.12.0+cpu \
       --index-url https://download.pytorch.org/whl/cpu \
  && pip install --no-cache-dir -r requirements.txt
 
