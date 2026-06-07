@@ -1,0 +1,93 @@
+{
+  "programming_languages": [
+    "python", "java", "javascript", "typescript", "c++", "c#", "go", "rust",
+    "ruby", "php", "swift", "kotlin", "scala", "r", "matlab", "julia",
+    "bash", "shell", "powershell", "perl", "haskell", "erlang", "elixir",
+    "dart", "lua", "groovy", "clojure", "f#", "cobol", "fortran", "vba",
+    "objective-c", "assembly"
+  ],
+  "web_frameworks": [
+    "react", "angular", "vue", "svelte", "nextjs", "nuxtjs", "gatsby",
+    "django", "flask", "fastapi", "spring", "spring boot", "express",
+    "rails", "laravel", "asp.net", "nestjs", "fastify", "hapi",
+    "starlette", "tornado", "aiohttp", "sanic", "bottle"
+  ],
+  "databases": [
+    "postgresql", "mysql", "sqlite", "mongodb", "redis", "elasticsearch",
+    "cassandra", "dynamodb", "oracle", "sql server", "mariadb", "neo4j",
+    "couchdb", "firestore", "bigtable", "snowflake", "redshift", "bigquery",
+    "cockroachdb", "planetscale", "supabase", "pinecone", "weaviate",
+    "qdrant", "milvus", "faiss", "pgvector", "timescaledb", "influxdb"
+  ],
+  "cloud_platforms": [
+    "aws", "azure", "gcp", "google cloud", "heroku", "digital ocean",
+    "linode", "vultr", "cloudflare", "vercel", "netlify", "fly.io",
+    "render", "railway", "hugging face", "lambda labs"
+  ],
+  "devops_tools": [
+    "docker", "kubernetes", "k8s", "helm", "terraform", "ansible",
+    "jenkins", "github actions", "gitlab ci", "circleci", "travis ci",
+    "argocd", "flux", "istio", "prometheus", "grafana", "datadog",
+    "new relic", "splunk", "elk stack", "logstash", "kibana",
+    "nginx", "apache", "haproxy", "traefik", "envoy",
+    "vagrant", "packer", "chef", "puppet", "saltstack"
+  ],
+  "ml_frameworks": [
+    "pytorch", "tensorflow", "keras", "scikit-learn", "sklearn",
+    "xgboost", "lightgbm", "catboost", "jax", "flax", "hugging face",
+    "transformers", "langchain", "llamaindex", "openai", "anthropic",
+    "stable diffusion", "yolo", "opencv", "nltk", "spacy", "gensim",
+    "fastai", "ray", "dask", "spark", "pyspark", "mlflow", "wandb",
+    "optuna", "hydra", "sentence-transformers", "faiss", "annoy",
+    "hnswlib", "detectron2", "mmdetection", "timm"
+  ],
+  "data_tools": [
+    "pandas", "numpy", "scipy", "matplotlib", "seaborn", "plotly",
+    "tableau", "power bi", "looker", "dbt", "airflow", "prefect",
+    "dagster", "great expectations", "polars", "arrow", "parquet",
+    "avro", "protobuf", "kafka", "rabbitmq", "celery", "spark",
+    "hadoop", "hive", "presto", "trino", "duckdb"
+  ],
+  "testing": [
+    "pytest", "unittest", "jest", "mocha", "jasmine", "cypress",
+    "selenium", "playwright", "testng", "junit", "mockito", "rspec",
+    "minitest", "phpunit", "go test", "vitest", "storybook"
+  ],
+  "soft_skills": [
+    "leadership", "communication", "teamwork", "problem solving",
+    "critical thinking", "time management", "project management",
+    "agile", "scrum", "kanban", "mentoring", "coaching",
+    "stakeholder management", "cross-functional", "collaboration"
+  ],
+  "security": [
+    "oauth", "jwt", "saml", "sso", "ldap", "ssl", "tls", "encryption",
+    "penetration testing", "owasp", "siem", "soc", "iam", "zero trust",
+    "vault", "secrets management", "waf", "ddos", "devsecops"
+  ],
+  "architecture": [
+    "microservices", "monolith", "serverless", "event-driven",
+    "rest", "graphql", "grpc", "websocket", "api gateway",
+    "cqrs", "event sourcing", "domain-driven design", "ddd",
+    "clean architecture", "hexagonal architecture", "saga pattern",
+    "circuit breaker", "load balancing", "caching", "cdn",
+    "message queue", "pub/sub", "service mesh"
+  ],
+  "version_control": [
+    "git", "github", "gitlab", "bitbucket", "svn", "mercurial"
+  ],
+  "mobile": [
+    "ios", "android", "react native", "flutter", "xamarin",
+    "ionic", "cordova", "expo"
+  ],
+  "ai_concepts": [
+    "machine learning", "deep learning", "nlp", "computer vision",
+    "reinforcement learning", "llm", "rag", "fine-tuning",
+    "prompt engineering", "embedding", "vector search",
+    "neural network", "cnn", "rnn", "lstm", "transformer",
+    "bert", "gpt", "diffusion model", "generative ai"
+  ],
+  "certifications": [
+    "aws certified", "azure certified", "gcp certified", "cka", "ckad",
+    "pmp", "scrum master", "cissp", "ceh", "oscp", "tensorflow certified"
+  ]
+}
