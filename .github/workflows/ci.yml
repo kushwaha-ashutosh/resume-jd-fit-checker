@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install CPU-only torch
+        run: |
+          pip install --upgrade pip
+          pip install torch==2.5.1+cpu --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Lint with ruff
+        run: ruff check .
+
+      - name: Run tests
+        run: pytest -v --tb=short
+
+  docker-build:
+    runs-on: ubuntu-latest
+    needs: lint-and-test
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t resume-fit-checker:ci .
+
+      - name: Smoke-test the built image
+        run: |
+          docker run -d --name test-container -p 7860:7860 resume-fit-checker:ci
+          # Wait for startup (model load takes ~20s on cold start)
+          sleep 30
+          curl --fail http://localhost:7860/health
+          docker rm -f test-container

@@ -1,6 +1,5 @@
 from pydantic import BaseModel, Field, field_validator
 
-
 _MIN_LEN = 50
 _MAX_LEN = 20_000
 

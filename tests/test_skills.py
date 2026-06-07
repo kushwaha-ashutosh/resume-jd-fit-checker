@@ -1,6 +1,5 @@
 """Tests for skill extraction and diff logic."""
-import pytest
-from core.skills import extract_skills, skill_diff, SkillDiff
+from core.skills import SkillDiff, extract_skills, skill_diff
 
 RESUME = (
     "Senior Python developer. "

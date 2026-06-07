@@ -1,9 +1,8 @@
 """Integration tests for the FastAPI endpoints."""
-import pytest
-from fastapi.testclient import TestClient
-
 # Import the bare app (without Gradio mount) for clean testing
 from fastapi import FastAPI
+from fastapi.testclient import TestClient
+
 from api.router import router
 
 app = FastAPI()

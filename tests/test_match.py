@@ -1,6 +1,5 @@
 """Tests for MatchService scoring."""
-import pytest
-from core.match import get_match_service, MatchResult
+from core.match import MatchResult, get_match_service
 
 LONG_RESUME = (
     "Senior Software Engineer with 7 years experience. "

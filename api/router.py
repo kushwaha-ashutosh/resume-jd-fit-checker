@@ -3,7 +3,6 @@ import time
 import uuid
 
 from fastapi import APIRouter, Request
-from fastapi.responses import JSONResponse
 
 from api.schemas import HealthResponse, MatchRequest, MatchResponse, VersionResponse
 from core.match import GIT_SHA, get_match_service

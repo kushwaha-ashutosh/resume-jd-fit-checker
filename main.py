@@ -6,7 +6,7 @@ import sys
 
 import gradio as gr
 from fastapi import FastAPI
-from fastapi.responses import JSONResponse, RedirectResponse
+from fastapi.responses import RedirectResponse
 
 from api.router import router
 from ui.app import build_gradio_app
